@@ -1,5 +1,5 @@
-# GolfCut Invite H5 Landing Page (2026-12-11)
+# GolfCut Universal Links AASA (2026-12-12)
 
-- Added mobile-first /invite landing page matching GolfCut Pro Figma Board 19.
-- Supports ?code= and ?name= query params, App Store download CTA, and swin://invite deep link.
+- Added /.well-known/apple-app-site-association for HL8322U5MX.com.swin.ai matching /invite*.
+- Added application/json Content-Type header in vercel.json.
 - Verified bun run build and bun run check:seo.

@@ -9,9 +9,25 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "golfcut-website.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "golfcut-website.vercel.app"
+        }
+      ],
       "destination": "https://golfcut.goswie.com/:path*",
       "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ]
     }
   ]
 }

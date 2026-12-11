@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["HL8322U5MX.com.swin.ai"],
+        "components": [
+          {
+            "/": "/invite*",
+            "comment": "Matches GolfCut Pro referral invite links"
+          }
+        ]
+      }
+    ]
+  }
+}

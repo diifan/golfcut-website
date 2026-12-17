@@ -1,6 +1,6 @@
 # GolfCut Social Comment & Outreach Reply Playbook
 
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 ## Core Factual Guardrails
 - **Supported platforms**: GolfCut app is currently available on **iOS (App Store)** only. Anyone on desktop or mobile can test ball tracing in the browser at `https://golfcut.goswie.com/try-tracer` without installing the app. Never promise unlaunched platforms.
@@ -18,3 +18,8 @@ Updated: 2026-12-16
 
 ### 3. Ball-Flight Confirmation & Clarity Check (2026-12-16 Dispatch)
 > Straight it is! Does the tracer show the flight clearly?
+
+### 4. Shot Submission Invitation (2026-12-17 Dispatch)
+> Send us the shot and we’ll see if we can trace it!
+
+- **Content note**: Prioritize publishing more similar golf shot-clip showcase reels; pair invitations with self-serve testing at `https://golfcut.goswie.com/try-tracer` when helpful, without promising guaranteed tracking before checking the clip.

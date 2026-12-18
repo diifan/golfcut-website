@@ -1,6 +1,6 @@
 # GolfCut Social Comment & Outreach Reply Playbook
 
-Updated: 2026-12-17
+Updated: 2026-12-18
 
 ## Core Factual Guardrails
 - **Supported platforms**: GolfCut app is currently available on **iOS (App Store)** only. Anyone on desktop or mobile can test ball tracing in the browser at `https://golfcut.goswie.com/try-tracer` without installing the app. Never promise unlaunched platforms.
@@ -23,3 +23,8 @@ Updated: 2026-12-17
 > Send us the shot and we’ll see if we can trace it!
 
 - **Content note**: Prioritize publishing more similar golf shot-clip showcase reels; pair invitations with self-serve testing at `https://golfcut.goswie.com/try-tracer` when helpful, without promising guaranteed tracking before checking the clip.
+
+### 5. Holiday Tracer + Santa Hat TikTok Reply & Prompt (2026-12-18 Dispatch)
+- **Reply to positive “Absolutely!” feedback**:
+> Love the energy! Drop your holiday swing clip (or try it yourself at https://golfcut.goswie.com/try-tracer) and let’s add a festive tracer + Santa hat!
+- **TikTok interactive post concept**: Feature GolfCut festive shot tracer + Santa hat overlay (existing local demo renders available in `christmas-tracers-20261215/`: `santa_hat.mp4`, `golfer_santa_hat.mp4`, `candy_cane.mp4`, `holiday_lights.mp4`) and invite viewers in the caption/comments to submit their shots.
